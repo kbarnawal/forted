@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message for Ted</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f2f5;
+            margin: 0;
+        }
+        .container {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome!</h1>
+        <p>Click the button below if the pop-up didn't appear.</p>
+        <button onclick="showAlert()">Show Message</button>
+    </div>
+
+    <script>
+        // This function creates the pop-up alert
+        function showAlert() {
+            alert("Please be patient, Ted and come back on Tuesday!");
+        }
+
+        // This triggers the pop-up automatically as soon as the page loads
+        window.onload = showAlert;
+    </script>
+
+</body>
+</html>
